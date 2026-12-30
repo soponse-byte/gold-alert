@@ -1,1 +1,1 @@
-{"setup": null, "armed": true}
+{"setup": {"side": "sell", "entry": 3526.330078, "stop": 3545.0, "target": 3514.5}, "armed": false}
